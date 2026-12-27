@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" width="100%" role="img" aria-label="Loop architecture schematic: three decoupled portals connecting to shared Express API, Gemini AI triage, and Supabase database">
+  <defs>
+    <linearGradient id="lBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1018" />
+      <stop offset="100%" stop-color="#111A26" />
+    </linearGradient>
+    <radialGradient id="lGlow" cx="55%" cy="48%" r="50%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="lGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.5" />
+    </pattern>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .sans { font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+      @keyframes loopSpin { from { stroke-dashoffset: 120; } to { stroke-dashoffset: 0; } }
+      .ring { stroke-dasharray: 28 92; animation: loopSpin 5s linear infinite; }
+    </style>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="518.5" height="298.5" rx="14" fill="url(#lBg)" stroke="#263448" stroke-width="1.2" />
+  <rect x="1" y="1" width="518" height="298" rx="14" fill="url(#lGrid)" opacity="0.6" />
+  <rect x="1" y="1" width="518" height="298" rx="14" fill="url(#lGlow)" />
+
+  <text x="24" y="30" fill="#34D399" font-size="10" letter-spacing="2" class="mono">PROJECT 03 · COLLABORATIVE</text>
+  <rect x="400" y="16" width="96" height="20" rx="4" fill="#10251F" stroke="#34D399" stroke-opacity="0.55" stroke-width="0.9" />
+  <text x="448" y="30" text-anchor="middle" fill="#34D399" font-size="9" letter-spacing="1" class="mono">3 LIVE PORTALS</text>
+
+  <!-- Left: 3 Decoupled Portals -->
+  <g transform="translate(28, 66)">
+    <rect x="0" y="0" width="142" height="42" rx="7" fill="#0F1724" stroke="#334155" stroke-width="1.1" />
+    <rect x="0" y="0" width="4" height="42" rx="2" fill="#E09F5A" />
+    <text x="16" y="19" fill="#F1F5F9" font-size="10.5" font-weight="600" class="sans">Landing Gateway</text>
+    <text x="16" y="33" fill="#64748B" font-size="8.5" class="mono">Vercel · React 19</text>
+
+    <rect x="0" y="56" width="142" height="42" rx="7" fill="#0F1724" stroke="#334155" stroke-width="1.1" />
+    <rect x="0" y="56" width="4" height="42" rx="2" fill="#38BDF8" />
+    <text x="16" y="75" fill="#F1F5F9" font-size="10.5" font-weight="600" class="sans">Customer Portal</text>
+    <text x="16" y="89" fill="#64748B" font-size="8.5" class="mono">Submit · Track · Feedback</text>
+
+    <rect x="0" y="112" width="142" height="42" rx="7" fill="#0F1724" stroke="#334155" stroke-width="1.1" />
+    <rect x="0" y="112" width="4" height="42" rx="2" fill="#34D399" />
+    <text x="16" y="131" fill="#F1F5F9" font-size="10.5" font-weight="600" class="sans">Admin &amp; Analyst</text>
+    <text x="16" y="145" fill="#64748B" font-size="8.5" class="mono">RBAC · SLA · Reports</text>
+  </g>
+
+  <!-- Connector lines -->
+  <g fill="none" stroke="#2D3E54" stroke-width="1.4">
+    <path d="M 170 87 L 208 87 L 222 143 L 238 143" />
+    <path d="M 170 143 L 238 143" />
+    <path d="M 170 199 L 208 199 L 222 143 L 238 143" />
+    <path d="M 332 143 L 372 143" />
+  </g>
+
+  <!-- Center: Loop feedback hub -->
+  <g transform="translate(285, 143)">
+    <circle cx="0" cy="0" r="46" fill="#0F1724" stroke="#233246" stroke-width="1.2" />
+    <circle cx="0" cy="0" r="46" fill="none" stroke="#34D399" stroke-width="2" class="ring" />
+    <circle cx="0" cy="0" r="34" fill="#131E2E" stroke="#34D399" stroke-opacity="0.35" stroke-width="1" />
+    <text x="0" y="-4" text-anchor="middle" fill="#F1F5F9" font-size="12" font-weight="700" class="mono">LOOP</text>
+    <text x="0" y="10" text-anchor="middle" fill="#34D399" font-size="8.3" class="mono">Express API</text>
+    <text x="0" y="21" text-anchor="middle" fill="#94A3B8" font-size="7.6" class="mono">Gemini Triage</text>
+  </g>
+
+  <!-- Right: Database & Resolution Output -->
+  <g transform="translate(372, 92)">
+    <rect x="0" y="0" width="120" height="46" rx="7" fill="#0F1724" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.1" />
+    <text x="60" y="20" text-anchor="middle" fill="#F1F5F9" font-size="10.5" font-weight="600" class="sans">Supabase DB</text>
+    <text x="60" y="34" text-anchor="middle" fill="#38BDF8" font-size="8.2" class="mono">15-Table Schema</text>
+
+    <rect x="0" y="58" width="120" height="46" rx="7" fill="#0F1724" stroke="#E09F5A" stroke-opacity="0.65" stroke-width="1.1" />
+    <text x="60" y="78" text-anchor="middle" fill="#F1F5F9" font-size="10.5" font-weight="600" class="sans">SLA &amp; Dispatch</text>
+    <text x="60" y="92" text-anchor="middle" fill="#E09F5A" font-size="8.2" class="mono">JWT · EmailJS · CSV</text>
+  </g>
+
+  <line x1="24" y1="246" x2="496" y2="246" stroke="#1E293B" stroke-width="1" />
+  <text x="24" y="270" fill="#F1F5F9" font-size="15" font-weight="700" class="sans">Loop</text>
+  <text x="72" y="270" fill="#64748B" font-size="10.5" class="mono">·  praveena507/Loop  ·  Co-authored</text>
+  <text x="496" y="270" text-anchor="end" fill="#34D399" font-size="9.5" letter-spacing="1.2" class="mono">NODE + SUPABASE</text>
+</svg>

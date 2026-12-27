@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" width="100%" role="img" aria-label="SemiconAI architecture schematic: MCU firmware analysis, KiCad verification, Evidence Graph, and isolated simulation worker">
+  <defs>
+    <linearGradient id="sBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1018" />
+      <stop offset="100%" stop-color="#131B29" />
+    </linearGradient>
+    <radialGradient id="sGlow" cx="30%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#E09F5A" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#E09F5A" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="sGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.55" />
+    </pattern>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .sans { font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+      @keyframes blink { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+      @keyframes trace { from { stroke-dashoffset: 64; } to { stroke-dashoffset: 0; } }
+      .b1 { animation: blink 2.6s ease-in-out infinite; }
+      .b2 { animation: blink 2.6s ease-in-out 1.1s infinite; }
+      .t1 { stroke-dasharray: 10 54; animation: trace 3.8s linear infinite; }
+    </style>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="518.5" height="298.5" rx="14" fill="url(#sBg)" stroke="#263448" stroke-width="1.2" />
+  <rect x="1" y="1" width="518" height="298" rx="14" fill="url(#sGrid)" opacity="0.65" />
+  <rect x="1" y="1" width="518" height="298" rx="14" fill="url(#sGlow)" />
+
+  <!-- Top plate bar -->
+  <text x="24" y="30" fill="#E09F5A" font-size="10" letter-spacing="2" class="mono">PROJECT 01 · OWN PLATFORM</text>
+  <rect x="404" y="16" width="92" height="20" rx="4" fill="#18202D" stroke="#475569" stroke-width="0.9" />
+  <text x="450" y="30" text-anchor="middle" fill="#CBD5E1" font-size="9" letter-spacing="1" class="mono">PHASE 00–13.1</text>
+
+  <!-- Left: Stylized LQFP MCU package -->
+  <g transform="translate(52, 86)">
+    <!-- Pins top/bottom -->
+    <g stroke="#E09F5A" stroke-width="2" stroke-opacity="0.75" stroke-linecap="round">
+      <line x1="22" y1="-10" x2="22" y2="2" /><line x1="36" y1="-10" x2="36" y2="2" /><line x1="50" y1="-10" x2="50" y2="2" />
+      <line x1="64" y1="-10" x2="64" y2="2" /><line x1="78" y1="-10" x2="78" y2="2" /><line x1="92" y1="-10" x2="92" y2="2" />
+      <line x1="22" y1="112" x2="22" y2="124" /><line x1="36" y1="112" x2="36" y2="124" /><line x1="50" y1="112" x2="50" y2="124" />
+      <line x1="64" y1="112" x2="64" y2="124" /><line x1="78" y1="112" x2="78" y2="124" /><line x1="92" y1="112" x2="92" y2="124" />
+      <!-- Pins left/right -->
+      <line x1="-10" y1="22" x2="2" y2="22" /><line x1="-10" y1="36" x2="2" y2="36" /><line x1="-10" y1="50" x2="2" y2="50" />
+      <line x1="-10" y1="64" x2="2" y2="64" /><line x1="-10" y1="78" x2="2" y2="78" /><line x1="-10" y1="92" x2="2" y2="92" />
+      <line x1="112" y1="22" x2="124" y2="22" /><line x1="112" y1="36" x2="124" y2="36" /><line x1="112" y1="50" x2="124" y2="50" />
+      <line x1="112" y1="64" x2="124" y2="64" /><line x1="112" y1="78" x2="124" y2="78" /><line x1="112" y1="92" x2="124" y2="92" />
+    </g>
+    <!-- Chip body -->
+    <rect x="2" y="2" width="110" height="110" rx="8" fill="#0F1724" stroke="#E09F5A" stroke-width="1.5" />
+    <rect x="14" y="14" width="86" height="86" rx="4" fill="#131E2E" stroke="#2B3A4F" stroke-width="1" />
+    <!-- Pin-1 notch dot -->
+    <circle cx="22" cy="22" r="2.8" fill="#E09F5A" class="b1" />
+    <!-- Label inside die -->
+    <text x="57" y="52" text-anchor="middle" fill="#F1F5F9" font-size="13" font-weight="700" class="mono">6-MCU</text>
+    <text x="57" y="68" text-anchor="middle" fill="#94A3B8" font-size="9" letter-spacing="0.8" class="mono">STM32 · AVR</text>
+    <text x="57" y="82" text-anchor="middle" fill="#64748B" font-size="8.5" class="mono">RP2040 · ESP32</text>
+  </g>
+
+  <!-- Routing bus connecting MCU to Evidence Graph -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 176 108 L 226 108 L 246 88 L 274 88" stroke="#29384D" stroke-width="1.5" />
+    <path d="M 176 136 L 274 136" stroke="#29384D" stroke-width="1.5" />
+    <path d="M 176 164 L 226 164 L 246 184 L 274 184" stroke="#29384D" stroke-width="1.5" />
+    <path d="M 176 136 L 274 136" stroke="#38BDF8" stroke-width="1.6" class="t1" />
+    <path d="M 176 108 L 226 108 L 246 88 L 274 88" stroke="#E09F5A" stroke-width="1.5" class="t1" />
+  </g>
+
+  <!-- Right: Evidence Graph & Epistemic States -->
+  <g transform="translate(274, 64)">
+    <!-- Node 1: Firmware / Verified -->
+    <rect x="0" y="0" width="218" height="44" rx="7" fill="#0F1724" stroke="#34D399" stroke-opacity="0.7" stroke-width="1.1" />
+    <circle cx="16" cy="22" r="4" fill="#34D399" class="b1" />
+    <text x="29" y="19" fill="#F1F5F9" font-size="11" font-weight="600" class="sans">Static Firmware Analysis</text>
+    <text x="29" y="34" fill="#34D399" font-size="8.8" letter-spacing="0.8" class="mono">VERIFIED · clang / cppcheck</text>
+
+    <!-- Node 2: KiCad / Visual -->
+    <rect x="0" y="54" width="218" height="44" rx="7" fill="#0F1724" stroke="#E09F5A" stroke-opacity="0.75" stroke-width="1.1" />
+    <circle cx="16" cy="76" r="4" fill="#E09F5A" class="b2" />
+    <text x="29" y="73" fill="#F1F5F9" font-size="11" font-weight="600" class="sans">Schematics &amp; Connections</text>
+    <text x="29" y="88" fill="#E09F5A" font-size="8.8" letter-spacing="0.8" class="mono">SUSPECTED · KiCad CLI + Netlist</text>
+
+    <!-- Node 3: Docker Sim Worker -->
+    <rect x="0" y="108" width="218" height="44" rx="7" fill="#0F1724" stroke="#38BDF8" stroke-opacity="0.75" stroke-width="1.1" />
+    <circle cx="16" cy="130" r="4" fill="#38BDF8" class="b1" />
+    <text x="29" y="127" fill="#F1F5F9" font-size="11" font-weight="600" class="sans">Isolated Docker Sim Worker</text>
+    <text x="29" y="142" fill="#38BDF8" font-size="8.8" letter-spacing="0.8" class="mono">SIMULATED · Renode / SimAVR</text>
+  </g>
+
+  <!-- Bottom telemetry bar -->
+  <line x1="24" y1="246" x2="496" y2="246" stroke="#1E293B" stroke-width="1" />
+  <text x="24" y="270" fill="#F1F5F9" font-size="15" font-weight="700" class="sans">SemiconAI</text>
+  <text x="112" y="270" fill="#64748B" font-size="10.5" class="mono">·  --network=none  ·  18 SQL Migrations</text>
+  <text x="496" y="270" text-anchor="end" fill="#E09F5A" font-size="9.5" letter-spacing="1.2" class="mono">FASTAPI + REACT</text>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" width="100%" role="img" aria-label="SATQUERY-AI geospatial analysis schematic: satellite AOI polygon, building footprint detection, Optical and SAR fusion, GeoJSON and PDF export">
+  <defs>
+    <linearGradient id="qBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1018" />
+      <stop offset="100%" stop-color="#111824" />
+    </linearGradient>
+    <radialGradient id="qGlow" cx="38%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="qGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M 22 0 L 0 0 0 22" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.55" />
+    </pattern>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .sans { font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+      @keyframes radarPulse { 0% { r: 26; opacity: 0.7; } 100% { r: 88; opacity: 0; } }
+      .radar { animation: radarPulse 4.2s ease-out infinite; }
+    </style>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="518.5" height="298.5" rx="14" fill="url(#qBg)" stroke="#263448" stroke-width="1.2" />
+  <rect x="1" y="1" width="518" height="298" rx="14" fill="url(#qGrid)" opacity="0.65" />
+  <rect x="1" y="1" width="518" height="298" rx="14" fill="url(#qGlow)" />
+
+  <text x="24" y="30" fill="#94A3B8" font-size="10" letter-spacing="2" class="mono">PROJECT 04 · TEAM SATNEXUS</text>
+  <rect x="404" y="16" width="92" height="20" rx="4" fill="#17202E" stroke="#475569" stroke-width="0.9" />
+  <text x="450" y="30" text-anchor="middle" fill="#CBD5E1" font-size="9" letter-spacing="1" class="mono">SIH 2026</text>
+
+  <!-- Left: Satellite AOI Map Frame -->
+  <g transform="translate(28, 56)">
+    <rect x="0" y="0" width="234" height="168" rx="10" fill="#0E1622" stroke="#2B3A4F" stroke-width="1.2" />
+    <!-- Water / river curve -->
+    <path d="M 10 132 Q 70 112 118 128 T 224 108" fill="none" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="10" stroke-linecap="round" />
+    <!-- Radar / SAR wave origin -->
+    <circle cx="117" cy="84" r="30" fill="none" stroke="#38BDF8" stroke-width="1" class="radar" />
+    <!-- AOI polygon -->
+    <polygon points="48,38 186,28 198,108 62,118" fill="#E09F5A" fill-opacity="0.08" stroke="#E09F5A" stroke-width="1.4" stroke-dasharray="5 3" />
+    <!-- Building footprints inside AOI -->
+    <g fill="#E09F5A" fill-opacity="0.45" stroke="#E09F5A" stroke-width="0.8">
+      <rect x="74" y="52" width="18" height="12" rx="1" />
+      <rect x="98" y="48" width="22" height="14" rx="1" />
+      <rect x="130" y="46" width="16" height="18" rx="1" />
+      <rect x="154" y="56" width="22" height="12" rx="1" />
+      <rect x="82" y="76" width="24" height="14" rx="1" />
+      <rect x="118" y="74" width="18" height="16" rx="1" />
+      <rect x="148" y="80" width="20" height="12" rx="1" />
+    </g>
+    <!-- Corner crosshair -->
+    <text x="12" y="20" fill="#64748B" font-size="8.2" class="mono">AOI · OPTICAL + SAR</text>
+    <text x="12" y="156" fill="#38BDF8" font-size="8.2" class="mono">m² · ha · buildings/km²</text>
+  </g>
+
+  <!-- Right: Pipeline Stages -->
+  <g transform="translate(284, 62)" class="mono">
+    <rect x="0" y="0" width="208" height="28" rx="5" fill="#0F1724" stroke="#2D3E54" stroke-width="1" />
+    <text x="12" y="18" fill="#CBD5E1" font-size="9.5">01  NL Query → Tool Routing</text>
+
+    <rect x="0" y="38" width="208" height="28" rx="5" fill="#0F1724" stroke="#E09F5A" stroke-opacity="0.6" stroke-width="1" />
+    <text x="12" y="56" fill="#E09F5A" font-size="9.5">02  DeepLabV3+ &amp; YOLO</text>
+
+    <rect x="0" y="76" width="208" height="28" rx="5" fill="#0F1724" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1" />
+    <text x="12" y="94" fill="#38BDF8" font-size="9.5">03  SAR Fusion &amp; Masking</text>
+
+    <rect x="0" y="114" width="208" height="28" rx="5" fill="#0F1724" stroke="#34D399" stroke-opacity="0.6" stroke-width="1" />
+    <text x="12" y="132" fill="#34D399" font-size="9.5">04  GeoJSON &amp; PDF Report</text>
+  </g>
+
+  <line x1="24" y1="246" x2="496" y2="246" stroke="#1E293B" stroke-width="1" />
+  <text x="24" y="270" fill="#F1F5F9" font-size="15" font-weight="700" class="sans">SATQUERY-AI</text>
+  <text x="136" y="270" fill="#64748B" font-size="10.5" class="mono">·  anguabishek17/SATQUERY-AI</text>
+  <text x="496" y="270" text-anchor="end" fill="#94A3B8" font-size="9.5" letter-spacing="1.2" class="mono">FASTAPI + GIS</text>
+</svg>

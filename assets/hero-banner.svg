@@ -1,0 +1,222 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="100%" role="img" aria-label="Dineshkumar M — AI and Full Stack Developer, Embedded Systems Enthusiast, Electronics and Communication Engineering Student">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F17" />
+      <stop offset="55%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#111926" />
+    </linearGradient>
+
+    <radialGradient id="copperGlow" cx="78%" cy="42%" r="42%">
+      <stop offset="0%" stop-color="#E09F5A" stop-opacity="0.16" />
+      <stop offset="55%" stop-color="#E09F5A" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#E09F5A" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="cyanGlow" cx="22%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="copperLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E09F5A" stop-opacity="0.95" />
+      <stop offset="65%" stop-color="#F0C086" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.35" />
+    </linearGradient>
+
+    <linearGradient id="traceFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="40%" stop-color="#38BDF8" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#E09F5A" stop-opacity="0.85" />
+    </linearGradient>
+
+    <pattern id="gridFine" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.55" />
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="330" rx="16" />
+    </clipPath>
+
+    <clipPath id="waferClip">
+      <circle cx="968" cy="166" r="108" />
+    </clipPath>
+
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+      @keyframes pulseNode {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+      @keyframes dashFlow {
+        from { stroke-dashoffset: 180; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes scanSweep {
+        0% { transform: translateY(-110px); opacity: 0; }
+        18% { opacity: 0.45; }
+        82% { opacity: 0.45; }
+        100% { transform: translateY(115px); opacity: 0; }
+      }
+      @keyframes slowRotate {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      .pulse { animation: pulseNode 3.2s ease-in-out infinite; }
+      .pulse-delay { animation: pulseNode 3.2s ease-in-out 1.4s infinite; }
+      .flow { stroke-dasharray: 18 162; animation: dashFlow 5.5s linear infinite; }
+      .flow-slow { stroke-dasharray: 26 154; animation: dashFlow 7.5s linear infinite; }
+      .scan { animation: scanSweep 5.8s ease-in-out infinite; }
+      .orbit { transform-origin: 968px 166px; animation: slowRotate 42s linear infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Canvas & subtle architectural layers -->
+    <rect x="0" y="0" width="1200" height="330" fill="url(#bgGrad)" />
+    <rect x="0" y="0" width="1200" height="330" fill="url(#gridFine)" opacity="0.7" />
+    <rect x="0" y="0" width="1200" height="330" fill="url(#copperGlow)" />
+    <rect x="0" y="0" width="1200" height="330" fill="url(#cyanGlow)" />
+
+    <!-- Top & bottom hairline rules -->
+    <line x1="0" y1="1" x2="1200" y2="1" stroke="url(#copperLine)" stroke-width="2" />
+    <line x1="56" y1="286" x2="1144" y2="286" stroke="#1E293B" stroke-width="1" />
+
+    <!-- Corner registration marks (engineering plate feel) -->
+    <g stroke="#334155" stroke-width="1.2" fill="none">
+      <path d="M 24 40 L 24 24 L 40 24" />
+      <path d="M 1160 24 L 1176 24 L 1176 40" />
+      <path d="M 24 290 L 24 306 L 40 306" />
+      <path d="M 1160 306 L 1176 306 L 1176 290" />
+    </g>
+
+    <!-- Background PCB traces leading into wafer -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 650 86 L 762 86 L 792 116 L 856 116" stroke="#243244" stroke-width="1.5" />
+      <path d="M 684 128 L 748 128 L 774 154 L 852 154" stroke="#243244" stroke-width="1.5" />
+      <path d="M 640 202 L 758 202 L 788 178 L 852 178" stroke="#243244" stroke-width="1.5" />
+      <path d="M 710 242 L 784 242 L 814 212 L 866 212" stroke="#243244" stroke-width="1.5" />
+
+      <!-- Subtle signal pulses along traces -->
+      <path d="M 650 86 L 762 86 L 792 116 L 856 116" stroke="#E09F5A" stroke-width="1.6" class="flow" opacity="0.85" />
+      <path d="M 640 202 L 758 202 L 788 178 L 852 178" stroke="#38BDF8" stroke-width="1.6" class="flow-slow" opacity="0.85" />
+
+      <!-- Right-side short exits -->
+      <path d="M 1076 122 L 1122 122 L 1142 102 L 1176 102" stroke="#243244" stroke-width="1.3" />
+      <path d="M 1078 166 L 1176 166" stroke="#243244" stroke-width="1.3" />
+      <path d="M 1072 212 L 1118 212 L 1138 232 L 1176 232" stroke="#243244" stroke-width="1.3" />
+    </g>
+
+    <!-- Via pads -->
+    <g>
+      <circle cx="650" cy="86" r="3" fill="#0D1117" stroke="#E09F5A" stroke-width="1.4" class="pulse" />
+      <circle cx="684" cy="128" r="2.6" fill="#0D1117" stroke="#475569" stroke-width="1.2" />
+      <circle cx="640" cy="202" r="3" fill="#0D1117" stroke="#38BDF8" stroke-width="1.4" class="pulse-delay" />
+      <circle cx="710" cy="242" r="2.6" fill="#0D1117" stroke="#475569" stroke-width="1.2" />
+    </g>
+
+    <!-- Right-side bespoke Silicon Wafer & Reticle Illustration -->
+    <g>
+      <!-- Outer precision orbital ring -->
+      <circle cx="968" cy="166" r="126" fill="none" stroke="#1E293B" stroke-width="1" stroke-dasharray="4 6" class="orbit" />
+      <circle cx="968" cy="166" r="115" fill="none" stroke="#29384D" stroke-width="1" />
+
+      <!-- Wafer outer disc -->
+      <circle cx="968" cy="166" r="108" fill="#0E1520" stroke="#E09F5A" stroke-opacity="0.5" stroke-width="1.4" />
+
+      <!-- Die grid inside wafer -->
+      <g clip-path="url(#waferClip)">
+        <g stroke="#1E2C3E" stroke-width="0.9">
+          <line x1="888" y1="58" x2="888" y2="274" />
+          <line x1="914" y1="58" x2="914" y2="274" />
+          <line x1="940" y1="58" x2="940" y2="274" />
+          <line x1="966" y1="58" x2="966" y2="274" />
+          <line x1="992" y1="58" x2="992" y2="274" />
+          <line x1="1018" y1="58" x2="1018" y2="274" />
+          <line x1="1044" y1="58" x2="1044" y2="274" />
+
+          <line x1="860" y1="88" x2="1076" y2="88" />
+          <line x1="860" y1="114" x2="1076" y2="114" />
+          <line x1="860" y1="140" x2="1076" y2="140" />
+          <line x1="860" y1="166" x2="1076" y2="166" />
+          <line x1="860" y1="192" x2="1076" y2="192" />
+          <line x1="860" y1="218" x2="1076" y2="218" />
+          <line x1="860" y1="244" x2="1076" y2="244" />
+        </g>
+
+        <!-- Highlighted active dies (warm copper & silicon cyan) -->
+        <rect x="942" y="142" width="22" height="22" rx="2" fill="#E09F5A" fill-opacity="0.22" stroke="#E09F5A" stroke-width="1.2" />
+        <rect x="968" y="142" width="22" height="22" rx="2" fill="#38BDF8" fill-opacity="0.18" stroke="#38BDF8" stroke-width="1" />
+        <rect x="942" y="168" width="22" height="22" rx="2" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="0.9" />
+        <rect x="968" y="168" width="22" height="22" rx="2" fill="#E09F5A" fill-opacity="0.16" stroke="#E09F5A" stroke-opacity="0.7" stroke-width="0.9" />
+        <rect x="916" y="116" width="22" height="22" rx="2" fill="#E09F5A" fill-opacity="0.10" stroke="#E09F5A" stroke-opacity="0.35" stroke-width="0.8" />
+        <rect x="994" y="194" width="22" height="22" rx="2" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="0.8" />
+        <rect x="994" y="116" width="22" height="22" rx="2" fill="#1E293B" fill-opacity="0.55" />
+        <rect x="916" y="194" width="22" height="22" rx="2" fill="#1E293B" fill-opacity="0.55" />
+
+        <!-- Subtle optical inspection scanline -->
+        <rect x="860" y="154" width="216" height="22" fill="url(#traceFade)" opacity="0.18" class="scan" />
+        <line x1="860" y1="166" x2="1076" y2="166" stroke="#38BDF8" stroke-width="1" class="scan" />
+      </g>
+
+      <!-- Wafer alignment notch (bottom) -->
+      <path d="M 961 274 L 968 265 L 975 274" fill="#0B0F17" stroke="#E09F5A" stroke-opacity="0.7" stroke-width="1.2" />
+
+      <!-- Center chip reticle -->
+      <circle cx="968" cy="166" r="3.5" fill="#E09F5A" class="pulse" />
+      <g stroke="#E09F5A" stroke-width="1" stroke-opacity="0.75">
+        <line x1="968" y1="52" x2="968" y2="62" />
+        <line x1="968" y1="270" x2="968" y2="280" />
+        <line x1="854" y1="166" x2="864" y2="166" />
+        <line x1="1072" y1="166" x2="1082" y2="166" />
+      </g>
+
+      <!-- Small schematic callout tag -->
+      <text x="968" y="42" text-anchor="middle" fill="#64748B" font-size="9.5" letter-spacing="2.2" class="mono">SILICON · FIRMWARE · AI</text>
+    </g>
+
+    <!-- Left-side Editorial Identity Block -->
+    <g transform="translate(56, 46)">
+      <!-- Eyebrow status label -->
+      <circle cx="5" cy="7" r="3.5" fill="#34D399" class="pulse" />
+      <text x="18" y="11" fill="#94A3B8" font-size="11.5" letter-spacing="2.4" class="mono">PORTFOLIO // B.E. ELECTRONICS &amp; COMMUNICATION</text>
+
+      <!-- Display Name -->
+      <text x="0" y="92" fill="#F1F5F9" font-size="58" font-weight="700" letter-spacing="-1.6" class="sans">Dineshkumar M</text>
+
+      <!-- Copper editorial rule -->
+      <rect x="0" y="114" width="84" height="3" rx="1.5" fill="#E09F5A" />
+      <rect x="92" y="114" width="28" height="3" rx="1.5" fill="#38BDF8" fill-opacity="0.7" />
+
+      <!-- Positioning subtitle -->
+      <text x="0" y="150" fill="#E2E8F0" font-size="19" font-weight="500" letter-spacing="0.1" class="sans">AI &amp; Full Stack Developer  <tspan fill="#E09F5A">|</tspan>  Embedded Systems Enthusiast</text>
+      <text x="0" y="179" fill="#94A3B8" font-size="14.5" font-weight="400" class="sans">Building evidence-driven software across firmware analysis, computer vision, and full-stack web systems.</text>
+
+      <!-- Compact domain pills -->
+      <g transform="translate(0, 200)" class="mono" font-size="10.5">
+        <rect x="0" y="0" width="106" height="24" rx="4" fill="#131B27" stroke="#2B394E" stroke-width="1" />
+        <text x="53" y="16" text-anchor="middle" fill="#E09F5A">FIRMWARE</text>
+
+        <rect x="116" y="0" width="128" height="24" rx="4" fill="#131B27" stroke="#2B394E" stroke-width="1" />
+        <text x="180" y="16" text-anchor="middle" fill="#38BDF8">COMPUTER VISION</text>
+
+        <rect x="254" y="0" width="110" height="24" rx="4" fill="#131B27" stroke="#2B394E" stroke-width="1" />
+        <text x="309" y="16" text-anchor="middle" fill="#CBD5E1">FULL STACK</text>
+
+        <rect x="374" y="0" width="108" height="24" rx="4" fill="#131B27" stroke="#2B394E" stroke-width="1" />
+        <text x="428" y="16" text-anchor="middle" fill="#94A3B8">VLSI &amp; IoT</text>
+      </g>
+    </g>
+
+    <!-- Bottom telemetry strip -->
+    <g transform="translate(56, 310)" fill="#64748B" font-size="10.5" letter-spacing="1.4" class="mono">
+      <text x="0" y="0">V.S.B ENGINEERING COLLEGE, KARUR</text>
+      <text x="330" y="0" fill="#334155">·</text>
+      <text x="352" y="0">TAMIL NADU, INDIA</text>
+      <text x="1088" y="0" text-anchor="end" fill="#E09F5A" fill-opacity="0.85">@dinesh37518</text>
+    </g>
+
+    <!-- Frame border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="328.5" rx="15.5" fill="none" stroke="#223044" stroke-width="1.2" />
+  </g>
+</svg>
